@@ -9,7 +9,7 @@ Checklist](https://github.com/OSGeo/osgeo/blob/master/incubation/documents/gradu
 Incubation Checklist
 ====================
 
-Open
+Open 
 ----
 
 1. Open: projects are expected to function in an open and public manner
@@ -19,12 +19,36 @@ and include:
    * [ ] Open decision making process:  comment_here
 2. Active and healthy community:
    * [ ] The project should have a community of developers and users who
-    actively collaborate and support each other in a healthy way.
+     actively collaborate and support each other in a healthy way.
      * comment_here
    * [ ] Long term viability of the project is demonstrated by showing
      participation and direction from multiple developers, who come from
      multiple organisations.
      * comment_here
+
+FAIR: Findable, Accessible, Interoperable, Reusable
+---------------------------------------------------
+1. Long-term preservation and access
+   * [] Has the project established a strategy for long-term preservation
+     and access to its releases and other relevant project artifacts?
+     The strategy should identify an appropriate trusted open access repository
+     or archival service and cover, where relevant, releases, documentation,
+     datasets, and other project artifacts.
+     * comment_here
+2. Persistent identification and attribution
+   * [] Does the project use or plan to adopt persistent identifiers (PIDs)
+   for software releases and, where appropriate, contributors, to support
+   persistent attribution and citation?
+     * Examples include DOIs for software releases and ORCID iDs for contributors.   
+     * comment_here
+   * [] Are citable software releases uniquely identifiable and linked to
+       the corresponding version of the source code? 
+3. Metadata
+   * [ ] Does the project provide sufficient machine-readable metadata to support
+   discovery, identification, interoperability, and reuse of its software and
+   other relevant artifacts?
+   * comment_here
+
 
 Copyright and License
 ---------------------
